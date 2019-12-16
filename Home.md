@@ -1,0 +1,9 @@
+# Riflebird
+
+Riflebird is a story about an [Artificial General Intelligence](https://en.wikipedia.org/wiki/Artificial_general_intelligence), and it is an online [installation art](https://www.tate.org.uk/art/art-terms/i/installation-art) piece in the form of a [festschrift](https://en.wiktionary.org/wiki/festschrift) dedicated to a fictional character in the story, and it is my learning playground for the study and exploration of a[rtificial intelligence](https://www.technologyreview.com/artificial-intelligence/), [machine learning](https://www.brookings.edu/research/what-is-machine-learning/), and [deep neural networks](https://www.forbes.com/sites/bernardmarr/2018/10/01/what-is-deep-learning-ai-a-simple-guide-with-8-practical-examples/#67e789768d4b) to use in my artwork.
+
+The first thing I am working on is a Riflebird landing page. For this, I'm using a css framework, [Skeleton](http://getskeleton.com/), that I've used before. Its GitHub repo is [here](https://github.com/dhg/Skeleton). I'm using a [tutorial](https://www.bloc.io/tutorials/jottly-a-beginner-s-guide-to-html-css-skeleton-and-animate-css#!/chapters/647) written by the folks at [Bloc](https://www.bloc.io/); I used this to build my first webpage from scratch. I'll explore other css frameworks later on; I'd like to master Bootstrap; I like putting together web pages from scratch, but I don't find a lot of it intuitive. It was slightly easier for me to build actual applications when I did it using Ruby on Rails.
+
+In order to add images to this wiki, I have to either have them uploaded already and use the URL or I have to have them uploaded to a GitHub repo, which, I guess, then gives me a URL, so I'm publishing this without images initially.
+
+Kleo
