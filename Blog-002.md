@@ -15,8 +15,8 @@ Running through a few posts, the preferred method is to use all lower case word 
 
 (All the details you learn from doing! In Markdown, the hashmark character for a title must be separated by a space from the first word of the title; thank you, Visual Studio Code, for letting me know.
 
-![Heading attempted without a space after the first hashtag.](/images/markdown-titles_001.jpg)
-![Heading attempted with a space after the first hashtag.](/images/markdown-titles_002.jpg)
+![Heading attempted without a space after the first hashtag.](https://raw.githubusercontent.com/KleoP/riflebird/master/images/markdown-titles_001.jpg)
+![Heading attempted with a space after the first hashtag.](https://raw.githubusercontent.com/KleoP/riflebird/master/images/markdown-titles_002.jpg)
 )
 
 ## Create a new repository for your project
